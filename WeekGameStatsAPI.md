@@ -14,9 +14,10 @@ Available data in results.
 
 ## WeekGameStats Object
 **week**
+
   Week of the season.
 **year**
-   Year games are played.
+  Year games are played.
 ## gameStats GameStats object
 Array of stats for all games of the week.
 ## GameStats Object

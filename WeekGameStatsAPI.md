@@ -1,9 +1,11 @@
 How to use the results returned from getWeekGameStats.
 
 # Introduction
+
 Available data in results.
 
 # Details
+
 **Example:**
 
 `var weekGameStats = getWeekGameStats(this.responseText);`
@@ -13,9 +15,11 @@ Available data in results.
 `alert("Away team is " + gameOneStats.awayTeam);`
 
 ## WeekGameStats Object
+
 **week**
 
   Week of the season.
+
 **year**
 
   Year games are played.

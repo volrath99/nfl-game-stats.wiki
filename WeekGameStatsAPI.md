@@ -17,40 +17,72 @@ Available data in results.
 
   Week of the season.
 **year**
+
   Year games are played.
+
 ## gameStats GameStats object
-Array of stats for all games of the week.
+
+  Array of stats for all games of the week.
+
 ## GameStats Object
+
 **gameDay**
 
-Abbreviated day of the game.
+  Abbreviated day of the game.
 **gameTime**
-Local time the game will played in 12-hour day format. No am/pm.
+
+  Local time the game will played in 12-hour day format. No am/pm.
+
 **gameStatus**
-During the game, the current quarter. Otherwise "Pregame", "Halftime, "Overtime", "Final", or "Final Overtime".
+
+  During the game, the current quarter. Otherwise "Pregame", "Halftime, "Overtime", "Final", or "Final Overtime".
+
 **timeInQuarter**
-Time left in the quarter in MM:SS format.
+  
+  Time left in the quarter in MM:SS format.
+
 **awayTeam** Team Object
-Away team. String value of the team's abbreviated city name.
+
+  Away team. String value of the team's abbreviated city name.
+
 **awayTeamScore**
-Away team's score.
+
+  Away team's score.
+
 **homeTeam** Team Object
-Home team. String value of the team's abbreviated city name.
+
+  Home team. String value of the team's abbreviated city name.
+
 **homeTeamScore**
-Home team's score.
+
+  Home team's score.
+
 **teamWithPossession**
-Team with possession of the ball. (Abbreviated city name)
+
+  Team with possession of the ball. (Abbreviated city name)
+
 **gameAlert**
-If goal for the team with possession has been scored; FG or TD. If interception occurred and now possession has changed; INT. If saftey; SAF.
+  
+  If goal for the team with possession has been scored; FG or TD. If interception occurred and now possession has changed; INT. If saftey; SAF.
+
 **isInRedZone**
-Boolean if team with possession is in the red zone.
+
+  Boolean if team with possession is in the red zone.
+
 **id**
-Id unique to this game.
+
+  Id unique to this game.
+
 **gameType**
-Type of game; REG (Regular Season), WC (Wild Card), DIV (Division), CON (Conference), PRO (Pro Bowl), SB (Super Bowl).
+
+  Type of game; REG (Regular Season), WC (Wild Card), DIV (Division), CON (Conference), PRO (Pro Bowl), SB (Super Bowl).
+
 **Team** Object
+
 **abbrCityname**
 
-Abbreviated city name.
+  Abbreviated city name.
+
 **mascotName**
-Mascot's name.
+
+  Mascot's name.

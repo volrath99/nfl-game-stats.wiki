@@ -81,7 +81,7 @@ Available data in results.
 
   Type of game; REG (Regular Season), WC (Wild Card), DIV (Division), CON (Conference), PRO (Pro Bowl), SB (Super Bowl).
 
-**Team** Object
+## Team Object
 
 **abbrCityname**
 

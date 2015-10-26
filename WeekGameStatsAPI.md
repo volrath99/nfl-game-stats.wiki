@@ -20,7 +20,7 @@ Available data in results.
 
   Year games are played.
 
-## gameStats GameStats object
+## gameStats [GameStats Object](#gamestats-object)
 
   Array of stats for all games of the week.
 

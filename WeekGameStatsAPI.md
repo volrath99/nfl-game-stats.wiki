@@ -7,7 +7,9 @@ Available data in results.
 **Example:**
 
 `var weekGameStats = getWeekGameStats(this.responseText);`
+
 `var gameOneStats = weekGameStats.gameStats[0];`
+
 `alert("Away team is " + gameOneStats.awayTeam);`
 
 ## WeekGameStats Object

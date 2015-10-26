@@ -13,4 +13,5 @@ Converts the NFL's XML game stats feed into a JSON data structure that is easy t
    
     `var weekGameStats = getWeekGameStats(this.responseText);`
 1. Use the returned JSON getWeekGameStats as you please.
+
 *A cross-domain request must be made.

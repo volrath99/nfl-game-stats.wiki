@@ -3,7 +3,7 @@
 Converts the NFL's XML game stats feed into a JSON data structure that is easy to work with.
 
 ## How to use
-1. Download and add nfl_game_stats-<version>.js and day_hours.js to your html.
+1. Download and add nfl_game_stats-_version_.js and day_hours.js to your html.
    
      `<script type="text/javascript" src="day_hours.js"></script>`
 

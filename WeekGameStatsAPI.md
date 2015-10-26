@@ -33,6 +33,7 @@ Available data in results.
 **gameDay**
 
   Abbreviated day of the game.
+
 **gameTime**
 
   Local time the game will played in 12-hour day format. No am/pm.
@@ -45,7 +46,7 @@ Available data in results.
   
   Time left in the quarter in MM:SS format.
 
-**awayTeam** Team Object
+**awayTeam** [Team Object](#team-object)
 
   Away team. String value of the team's abbreviated city name.
 
@@ -53,7 +54,7 @@ Available data in results.
 
   Away team's score.
 
-**homeTeam** Team Object
+**homeTeam** [Team Object](#team-object)
 
   Home team. String value of the team's abbreviated city name.
 

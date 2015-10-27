@@ -8,7 +8,7 @@ Converts the NFL's XML game stats feed into a JSON data structure that is easy t
      `<script type="text/javascript" src="day_hours.js"></script>`
 
      `<script type="text/javascript" src="nfl_game_stats.js"></script>`
-1. Make a [cross-domain request](http://www.html5rocks.com/en/tutorials/cors/) to http://www.nfl.com/liveupdate/scorestrip/ss.xml during the regular season or http://www.nfl.com/liveupdate/scorestrip/postseason/ss.xml during the post season.
+1. Make a [cross-domain request](https://en.wikipedia.org/wiki/XMLHttpRequest#Cross-domain_requests) to http://www.nfl.com/liveupdate/scorestrip/ss.xml during the regular season or http://www.nfl.com/liveupdate/scorestrip/postseason/ss.xml during the post season.
 1. Call getWeekGameStats.
    
     `var weekGameStats = getWeekGameStats(this.responseText);`
